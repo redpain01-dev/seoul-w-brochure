@@ -1,0 +1,106 @@
+/* ==========================================================================
+   서울W내과 서울점 검진 브로셔 - Responsive CSS
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .estimator-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .estimator-summary {
+    position: static;
+    top: auto;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Mobile menu can be toggled */
+  }
+
+  .hero-section {
+    padding-top: 140px;
+    padding-bottom: 60px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-sub {
+    font-size: 1rem;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .quiz-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .programs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .add-ons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prep-steps-list .prep-step-card {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .prep-time {
+    min-width: auto;
+  }
+
+  .quick-cta-bar {
+    padding: 10px 16px;
+  }
+
+  .quick-cta-bar .btn {
+    padding: 10px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+@media print {
+  .site-header,
+  .quick-cta-bar,
+  .admin-badge-btn,
+  .quiz-section,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .glass-panel,
+  .glass-panel-gold {
+    background: #ffffff !important;
+    border: 1px solid #cccccc !important;
+    color: #000000 !important;
+  }
+
+  .text-gold, .text-teal {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+  }
+}
